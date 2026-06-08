@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/manojtate/Learning/SpringAi/file_op_mcp",
+        "/Users/manojtate/Learning/SpringAi/personal_data",
+        "/Users/manojtate/Learning/SpringAi/mcp-app/cretedByMCP"
+      ]
+    }
+  }
+}
